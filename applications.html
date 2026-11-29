@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Applications — Simplah Software</title>
+  <meta name="description" content="Focused desktop and web applications from Simplah Software." />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Simplah Software Home">
+        <img src="simplah-logo-final.svg" alt="Simplah Software" class="brand-logo" />
+      </a>
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <nav id="primary-navigation" class="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="applications.html" class="nav-link active" aria-current="page">Applications</a></li>
+          <li><a href="games.html" class="nav-link">Games</a></li>
+          <li><a href="mobile.html" class="nav-link">Mobile</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="page-eyebrow">Applications</p>
+        <h1 class="page-title">Clean tools for everyday work.</h1>
+        <p class="page-subtitle">
+          Purpose-built applications designed to streamline your workflow without getting in the way.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="card-grid">
+          <article class="card">
+            <span class="card-meta">Agile Management</span>
+            <h2 class="card-title">Flyhalf</h2>
+            <p class="card-description">
+              A very, very opinionated Agile Scrum management system built in Go—designed for clarity, tactical scrum management, and focused team execution.
+            </p>
+            <div class="card-footer">
+              <span class="card-tag">Go &middot; Web &middot; AWS</span>
+              <a href="https://github.com/cfegela/flyhalf" class="text-link" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="card-meta">Reservations</span>
+            <h2 class="card-title">Schedulah</h2>
+            <p class="card-description">
+              A full-stack equipment rental and reservation platform for managing inventory, availability windows, and date-based bookings with Python Lambda handlers, DynamoDB, and vanilla JavaScript.
+            </p>
+            <div class="card-footer">
+              <span class="card-tag">Python &middot; JavaScript &middot; DynamoDB</span>
+              <a href="https://github.com/cfegela/schedulah" class="text-link" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Simplah Software. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="applications.html">Applications</a>
+        <a href="games.html">Games</a>
+        <a href="mobile.html">Mobile</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

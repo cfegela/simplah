@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mobile — Simplah Software</title>
+  <meta name="description" content="Focused mobile applications for Android from Simplah Software." />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Simplah Software Home">
+        <img src="simplah-logo-final.svg" alt="Simplah Software" class="brand-logo" />
+      </a>
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <nav id="primary-navigation" class="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="applications.html" class="nav-link">Applications</a></li>
+          <li><a href="games.html" class="nav-link">Games</a></li>
+          <li><a href="mobile.html" class="nav-link active" aria-current="page">Mobile</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="page-eyebrow">Mobile</p>
+        <h1 class="page-title">Fast, focused apps in your&nbsp;pocket.</h1>
+        <p class="page-subtitle">
+          Mobile experiences built for clarity, speed, and everyday usefulness on Android.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="card-grid">
+          <article class="card">
+            <span class="card-meta">Camera &amp; Media</span>
+            <h2 class="card-title">Snappah</h2>
+            <p class="card-description">
+              A minimal, distraction-free point-and-shoot camera app for Android built with Jetpack Compose and CameraX, featuring an integrated media gallery and photo editor powered by Google ML Kit and Media3.
+            </p>
+            <div class="card-footer">
+              <span class="card-tag">Kotlin &middot; Android &middot; CameraX</span>
+              <a href="https://github.com/cfegela/snappah" class="text-link" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="card-meta">Focus &amp; Privacy</span>
+            <h2 class="card-title">Blockah</h2>
+            <p class="card-description">
+              A minimalist, privacy-first Android app for self-blocking distracting websites in Chrome. Evaluates URLs locally in sub-millisecond time and intervenes with a calming screen—without commercial bloat.
+            </p>
+            <div class="card-footer">
+              <span class="card-tag">Kotlin &middot; Android</span>
+              <a href="https://github.com/cfegela/blockah" class="text-link" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="card-meta">File Utility</span>
+            <h2 class="card-title">Movah</h2>
+            <p class="card-description">
+              A lightweight, reliable Android utility that moves files between directories on a daily schedule. Built with Jetpack Compose, Room, AlarmManager, and foreground services for Doze-resilient transfers.
+            </p>
+            <div class="card-footer">
+              <span class="card-tag">Kotlin &middot; Android &middot; Compose</span>
+              <a href="https://github.com/cfegela/movah" class="text-link" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Simplah Software. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="applications.html">Applications</a>
+        <a href="games.html">Games</a>
+        <a href="mobile.html">Mobile</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

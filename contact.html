@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Simplah Software</title>
+  <meta name="description" content="Get in touch with Simplah Software for support, feedback, or inquiries." />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Simplah Software Home">
+        <img src="simplah-logo-final.svg" alt="Simplah Software" class="brand-logo" />
+      </a>
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <nav id="primary-navigation" class="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="applications.html" class="nav-link">Applications</a></li>
+          <li><a href="games.html" class="nav-link">Games</a></li>
+          <li><a href="mobile.html" class="nav-link">Mobile</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="contact.html" class="nav-link active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="page-eyebrow">Contact</p>
+        <h1 class="page-title">Get in touch.</h1>
+        <p class="page-subtitle">
+          Have a question about an application, game, or mobile app—or want to collaborate? Send us a note below.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name" class="form-label">Name</label>
+            <input type="text" id="name" name="name" class="form-control" placeholder="Your name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="you@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="topic" class="form-label">Topic</label>
+            <select id="topic" name="topic" class="form-control">
+              <option value="general">General Inquiry</option>
+              <option value="applications">Applications</option>
+              <option value="games">Games</option>
+              <option value="mobile">Mobile</option>
+              <option value="support">Support</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message" class="form-label">Message</label>
+            <textarea id="message" name="message" class="form-control" placeholder="How can we help?" required></textarea>
+          </div>
+
+          <div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </div>
+
+          <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+        </form>
+
+        <aside class="contact-aside">
+          <h2>Direct Channels</h2>
+          <p>Prefer reaching out directly? Use any of the channels below.</p>
+          <ul class="contact-list">
+            <li>
+              <span>Email</span>
+              <a href="mailto:hello@simplah.com">hello@simplah.com</a>
+            </li>
+            <li>
+              <span>Support</span>
+              <a href="mailto:support@simplah.com">support@simplah.com</a>
+            </li>
+            <li>
+              <span>GitHub</span>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer">github.com/simplah</a>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Simplah Software. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="applications.html">Applications</a>
+        <a href="games.html">Games</a>
+        <a href="mobile.html">Mobile</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
